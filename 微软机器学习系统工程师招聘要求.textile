@@ -8,14 +8,14 @@ DeepSpeed是业界最重要的机器学习系统优化方案之一，目前DeepS
 2.对GPU系统结构有深入的理解，熟练使用CUDA，能够手工构建高效的GPU算子，熟悉主流的GPU算子优化工具（CUTLASS、Triton等）
 3.理解大模型的结构与计算访存执行细节，对于大模型部署的系统瓶颈有深入的认知与理解
 4.理解大模型Kernel优化、KV-cache/存储管理优化、Serving优化的现有技术及其限制
-熟悉机器学习GPU通信优化
-熟悉模型压缩优化，有modeling优化经验者优先
-同时具有NVIDIA与AMD等多类GPU优化经验者优先
-同时具有手工Kernel开发与编译器开发经验者优先
+5.熟悉机器学习GPU通信优化
+6.熟悉模型压缩优化，有modeling优化经验者优先
+7.同时具有NVIDIA与AMD等多类GPU优化经验者优先
+8.同时具有手工Kernel开发与编译器开发经验者优先
 
 职位描述：
-Senior Research Engineer：[https://jobs.careers.microsoft.com/global/en/job/1657016/Sr--Software-Engineer--DeepSpeed](https://link.zhihu.com/?target=https%3A//jobs.careers.microsoft.com/global/en/job/1657016/Sr--Software-Engineer--DeepSpeed)
-Principal Research Engineer：[https://jobs.careers.microsoft.com](https://link.zhihu.com/?target=https%3A//jobs.careers.microsoft.com/global/en/job/1657010/Principal-Software-Engineer--DeepSpeed)
+1.Senior Research Engineer：[https://jobs.careers.microsoft.com/global/en/job/1657016/Sr--Software-Engineer--DeepSpeed](https://link.zhihu.com/?target=https%3A//jobs.careers.microsoft.com/global/en/job/1657016/Sr--Software-Engineer--DeepSpeed)
+2.Principal Research Engineer：[https://jobs.careers.microsoft.com](https://link.zhihu.com/?target=https%3A//jobs.careers.microsoft.com/global/en/job/1657010/Principal-Software-Engineer--DeepSpeed)
 
 作者：JamesTheZ
 链接：https://zhuanlan.zhihu.com/p/663481696
